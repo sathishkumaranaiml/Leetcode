@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 193 | 106 | 82 | 5 |
+| 194 | 107 | 82 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 19 days | 50 |
+| 1 days | 19 days | 51 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-15 | 4 |
 | 2026-09-16 | 5 |
 | 2026-09-17 | 3 |
 | 2026-09-18 | 4 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-10-11 | 3 |
 | 2026-10-12 | 1 |
 | 2026-10-19 | 1 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 100 | 52% |
+| Array | 101 | 52% |
 | Database | 46 | 24% |
 | Hash Table | 46 | 24% |
 | String | 45 | 23% |
 | Two Pointers | 42 | 22% |
 | Sorting | 36 | 19% |
-| Sliding Window | 32 | 17% |
+| Sliding Window | 32 | 16% |
 | Prefix Sum | 22 | 11% |
 | Binary Search | 18 | 9% |
-| Math | 13 | 7% |
+| Math | 14 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 130 |
+| [Array](Topics/array/) | 131 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 27 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -73,7 +73,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 3 |
 | [Linked List](Topics/linked-list/) | 5 |
-| [Math](Topics/math/) | 19 |
+| [Math](Topics/math/) | 20 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 5 |
