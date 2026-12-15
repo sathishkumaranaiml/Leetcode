@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-15T14:57:00.569Z",
+  "updatedAt": "2026-12-15T14:59:11.269Z",
   "problems": [
     {
       "frontendId": "238",
@@ -483,7 +483,7 @@
           "filename": "2256-minimum-average-difference.py",
           "path": "leetcode/2256-minimum-average-difference/2256-minimum-average-difference.py",
           "sha": "6e44dcfbc1fdd3b26170563bbcdd0854af5ed2b7",
-          "lastSyncedAt": "2026-12-15T14:57:00.569Z"
+          "lastSyncedAt": "2026-12-15T14:59:11.269Z"
         }
       ]
     },
