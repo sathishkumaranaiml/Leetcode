@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 195 | 108 | 82 | 5 |
+| 196 | 108 | 83 | 5 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-10-11 | 3 |
 | 2026-10-12 | 1 |
 | 2026-10-19 | 1 |
-| 2026-12-15 | 2 |
+| 2026-12-15 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 101 | 52% |
-| Database | 46 | 24% |
-| Hash Table | 46 | 24% |
-| String | 46 | 24% |
-| Two Pointers | 42 | 22% |
+| Array | 102 | 52% |
+| Database | 46 | 23% |
+| Hash Table | 46 | 23% |
+| String | 46 | 23% |
+| Two Pointers | 42 | 21% |
 | Sorting | 36 | 18% |
 | Sliding Window | 32 | 16% |
-| Prefix Sum | 22 | 11% |
+| Prefix Sum | 23 | 12% |
 | Binary Search | 18 | 9% |
 | Math | 14 | 7% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 131 |
+| [Array](Topics/array/) | 132 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 27 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 24 |
+| [Prefix Sum](Topics/prefix-sum/) | 25 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
