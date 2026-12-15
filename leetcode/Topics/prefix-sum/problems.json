@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-10-12T01:27:30.024Z",
+  "updatedAt": "2026-12-15T14:53:51.956Z",
   "problems": [
     {
       "frontendId": "238",
@@ -464,6 +464,26 @@
           "path": "leetcode/2024-maximize-the-confusion-of-an-exam/2024-maximize-the-confusion-of-an-exam.py",
           "sha": "8ce65c97b9f0b9467badc963947dfed9dcd1a5e6",
           "lastSyncedAt": "2026-10-11T08:02:37.541Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "leetcode/2256-minimum-average-difference/",
+      "readmePath": "leetcode/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2256-minimum-average-difference.py",
+          "path": "leetcode/2256-minimum-average-difference/2256-minimum-average-difference.py",
+          "sha": "6e44dcfbc1fdd3b26170563bbcdd0854af5ed2b7",
+          "lastSyncedAt": "2026-12-15T14:53:51.956Z"
         }
       ]
     },
