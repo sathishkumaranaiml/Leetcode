@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-10-19T15:10:30.456Z",
+  "updatedAt": "2026-12-17T14:11:34.797Z",
   "problems": [
     {
       "frontendId": "33",
@@ -44,6 +44,26 @@
           "path": "leetcode/0074-search-a-2d-matrix/0074-search-a-2d-matrix.py",
           "sha": "75020f772069a3962d616dbde3b6ec4de3edbb06",
           "lastSyncedAt": "2026-10-11T07:17:01.167Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "problemName": "0153-find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "folderPath": "leetcode/0153-find-minimum-in-rotated-sorted-array/",
+      "readmePath": "leetcode/0153-find-minimum-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0153-find-minimum-in-rotated-sorted-array.py",
+          "path": "leetcode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.py",
+          "sha": "c21de640ac5a4c08c953f890c9b86ef57653a268",
+          "lastSyncedAt": "2026-12-17T14:11:34.797Z"
         }
       ]
     },
