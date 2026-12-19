@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T08:59:01.230Z",
+  "updatedAt": "2026-12-19T09:19:07.745Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2292,6 +2292,26 @@
           "path": "leetcode/2110-number-of-smooth-descent-periods-of-a-stock/2110-number-of-smooth-descent-periods-of-a-stock.py",
           "sha": "bd06db4e4036a58e7ceafcbccd88c4d79b308cd6",
           "lastSyncedAt": "2026-10-11T07:25:56.287Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2148",
+      "title": "Count Elements With Strictly Smaller and Greater Elements ",
+      "slug": "count-elements-with-strictly-smaller-and-greater-elements",
+      "problemName": "2148-count-elements-with-strictly-smaller-and-greater-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/",
+      "folderPath": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/",
+      "readmePath": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2148-count-elements-with-strictly-smaller-and-greater-elements.py",
+          "path": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.py",
+          "sha": "49ce4e3bceb11f0d3e3dee2461f0a6867684d6b9",
+          "lastSyncedAt": "2026-12-19T09:19:07.745Z"
         }
       ]
     },
