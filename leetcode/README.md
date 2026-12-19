@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 199 | 110 | 84 | 5 |
+| 200 | 111 | 84 | 5 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-10-19 | 1 |
 | 2026-12-15 | 3 |
 | 2026-12-17 | 1 |
-| 2026-12-19 | 2 |
+| 2026-12-19 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 103 | 52% |
+| Array | 104 | 52% |
 | Database | 46 | 23% |
 | Hash Table | 46 | 23% |
 | String | 46 | 23% |
@@ -42,16 +42,16 @@ Contains topicwise list of solved problems.
 | Sorting | 36 | 18% |
 | Sliding Window | 32 | 16% |
 | Prefix Sum | 23 | 12% |
-| Binary Search | 21 | 11% |
+| Binary Search | 22 | 11% |
 | Math | 14 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 133 |
+| [Array](Topics/array/) | 134 |
 | [Backtracking](Topics/backtracking/) | 4 |
-| [Binary Search](Topics/binary-search/) | 30 |
+| [Binary Search](Topics/binary-search/) | 31 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
