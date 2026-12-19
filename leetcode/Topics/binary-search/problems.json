@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-19T07:46:40.049Z",
+  "updatedAt": "2026-12-19T07:47:58.768Z",
   "problems": [
     {
       "frontendId": "33",
@@ -163,7 +163,7 @@
           "filename": "0278-first-bad-version.py",
           "path": "leetcode/0278-first-bad-version/0278-first-bad-version.py",
           "sha": "50ac3ae98960e8bac253f539eb8e85114e98bc6a",
-          "lastSyncedAt": "2026-12-19T07:46:40.049Z"
+          "lastSyncedAt": "2026-12-19T07:47:58.768Z"
         }
       ]
     },
