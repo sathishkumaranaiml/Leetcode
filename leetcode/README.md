@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 200 | 111 | 84 | 5 |
+| 201 | 112 | 84 | 5 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-10-19 | 1 |
 | 2026-12-15 | 3 |
 | 2026-12-17 | 1 |
-| 2026-12-19 | 3 |
+| 2026-12-19 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 104 | 52% |
+| Array | 105 | 52% |
 | Database | 46 | 23% |
 | Hash Table | 46 | 23% |
 | String | 46 | 23% |
 | Two Pointers | 42 | 21% |
-| Sorting | 36 | 18% |
+| Sorting | 37 | 18% |
 | Sliding Window | 32 | 16% |
-| Prefix Sum | 23 | 12% |
+| Prefix Sum | 23 | 11% |
 | Binary Search | 22 | 11% |
 | Math | 14 | 7% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 134 |
+| [Array](Topics/array/) | 135 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 31 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -58,7 +58,7 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
-| [Counting](Topics/counting/) | 13 |
+| [Counting](Topics/counting/) | 14 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 46 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
 | [Simulation](Topics/simulation/) | 9 |
 | [Sliding Window](Topics/sliding-window/) | 34 |
-| [Sorting](Topics/sorting/) | 41 |
+| [Sorting](Topics/sorting/) | 42 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 58 |
 | [String Matching](Topics/string-matching/) | 5 |
