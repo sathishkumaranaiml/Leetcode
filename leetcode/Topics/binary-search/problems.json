@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-19T07:30:05.763Z",
+  "updatedAt": "2026-12-19T07:46:40.049Z",
   "problems": [
     {
       "frontendId": "33",
@@ -144,6 +144,26 @@
           "path": "leetcode/0268-missing-number/0268-missing-number.py",
           "sha": "d29560b3606474713284575e993f496025e7b0f7",
           "lastSyncedAt": "2026-10-11T07:18:36.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "leetcode/0278-first-bad-version/",
+      "readmePath": "leetcode/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0278-first-bad-version.py",
+          "path": "leetcode/0278-first-bad-version/0278-first-bad-version.py",
+          "sha": "50ac3ae98960e8bac253f539eb8e85114e98bc6a",
+          "lastSyncedAt": "2026-12-19T07:46:40.049Z"
         }
       ]
     },
