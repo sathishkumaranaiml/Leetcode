@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-19T15:10:30.456Z",
+  "updatedAt": "2026-12-19T09:19:07.745Z",
   "problems": [
     {
       "frontendId": "15",
@@ -672,6 +672,26 @@
           "path": "leetcode/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.py",
           "sha": "768601b872d8fa06dcb7e93afa47d95a48b429e7",
           "lastSyncedAt": "2026-10-19T15:10:30.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2148",
+      "title": "Count Elements With Strictly Smaller and Greater Elements ",
+      "slug": "count-elements-with-strictly-smaller-and-greater-elements",
+      "problemName": "2148-count-elements-with-strictly-smaller-and-greater-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/",
+      "folderPath": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/",
+      "readmePath": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2148-count-elements-with-strictly-smaller-and-greater-elements.py",
+          "path": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.py",
+          "sha": "49ce4e3bceb11f0d3e3dee2461f0a6867684d6b9",
+          "lastSyncedAt": "2026-12-19T09:19:07.745Z"
         }
       ]
     },
