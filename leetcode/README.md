@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 198 | 109 | 84 | 5 |
+| 199 | 110 | 84 | 5 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-10-19 | 1 |
 | 2026-12-15 | 3 |
 | 2026-12-17 | 1 |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
@@ -42,7 +42,7 @@ Contains topicwise list of solved problems.
 | Sorting | 36 | 18% |
 | Sliding Window | 32 | 16% |
 | Prefix Sum | 23 | 12% |
-| Binary Search | 20 | 10% |
+| Binary Search | 21 | 11% |
 | Math | 14 | 7% |
 
 ## Topics
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 133 |
 | [Backtracking](Topics/backtracking/) | 4 |
-| [Binary Search](Topics/binary-search/) | 29 |
+| [Binary Search](Topics/binary-search/) | 30 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Hash Function](Topics/hash-function/) | 2 |
 | [Hash Table](Topics/hash-table/) | 55 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
-| [Interactive](Topics/interactive/) | 1 |
+| [Interactive](Topics/interactive/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 3 |
 | [Linked List](Topics/linked-list/) | 5 |
 | [Math](Topics/math/) | 20 |
