@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-19T09:19:07.745Z",
+  "updatedAt": "2026-12-19T11:22:29.358Z",
   "problems": [
     {
       "frontendId": "347",
@@ -237,6 +237,14 @@
       "folderPath": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/",
       "readmePath": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/README.md",
       "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2148-count-elements-with-strictly-smaller-and-greater-elements.py",
+          "path": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.py",
+          "sha": "49ce4e3bceb11f0d3e3dee2461f0a6867684d6b9",
+          "lastSyncedAt": "2026-12-19T11:22:29.358Z"
+        },
         {
           "language": "Python3",
           "extension": ".py",
