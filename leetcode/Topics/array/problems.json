@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T10:43:34.443Z",
+  "updatedAt": "2026-12-20T10:51:08.042Z",
   "problems": [
     {
       "frontendId": "1",
@@ -472,6 +472,26 @@
           "path": "leetcode/0078-subsets/0078-subsets.py",
           "sha": "8577a94f5fffe7733cb7f10b4d0e24e18362ffdb",
           "lastSyncedAt": "2026-10-11T07:58:13.902Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "81",
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "problemName": "0081-search-in-rotated-sorted-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+      "folderPath": "leetcode/0081-search-in-rotated-sorted-array-ii/",
+      "readmePath": "leetcode/0081-search-in-rotated-sorted-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0081-search-in-rotated-sorted-array-ii.py",
+          "path": "leetcode/0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.py",
+          "sha": "f9ee9dfadff66c09205dcc823ab30c90c0c41d8c",
+          "lastSyncedAt": "2026-12-20T10:51:08.042Z"
         }
       ]
     },
