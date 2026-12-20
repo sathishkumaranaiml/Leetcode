@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 203 | 112 | 86 | 5 |
+| 204 | 112 | 86 | 6 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 3 |
 | 2026-12-17 | 1 |
 | 2026-12-19 | 4 |
-| 2026-12-20 | 2 |
+| 2026-12-20 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 107 | 53% |
+| Array | 108 | 53% |
 | Database | 46 | 23% |
 | Hash Table | 46 | 23% |
 | String | 46 | 23% |
 | Two Pointers | 42 | 21% |
 | Sorting | 37 | 18% |
 | Sliding Window | 32 | 16% |
-| Binary Search | 24 | 12% |
+| Binary Search | 25 | 12% |
 | Prefix Sum | 23 | 11% |
 | Math | 14 | 7% |
 
@@ -49,9 +49,9 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 137 |
+| [Array](Topics/array/) | 138 |
 | [Backtracking](Topics/backtracking/) | 4 |
-| [Binary Search](Topics/binary-search/) | 33 |
+| [Binary Search](Topics/binary-search/) | 34 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Hash Function](Topics/hash-function/) | 2 |
 | [Hash Table](Topics/hash-table/) | 55 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
-| [Interactive](Topics/interactive/) | 2 |
+| [Interactive](Topics/interactive/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 3 |
 | [Linked List](Topics/linked-list/) | 5 |
 | [Math](Topics/math/) | 20 |
@@ -95,7 +95,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 58 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
-| [Ternary Search](Topics/ternary-search/) | 1 |
+| [Ternary Search](Topics/ternary-search/) | 2 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 1 |
 | [Trie](Topics/trie/) | 1 |
