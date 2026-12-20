@@ -5,7 +5,7 @@
     "name": "Ternary Search",
     "tagId": "79567"
   },
-  "updatedAt": "2026-10-11T08:00:35.274Z",
+  "updatedAt": "2026-12-20T15:28:22.256Z",
   "problems": [
     {
       "frontendId": "852",
@@ -24,6 +24,26 @@
           "path": "leetcode/0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.py",
           "sha": "c68cc3c93c43b4f2baf99dd2c2a219b3612fa0d5",
           "lastSyncedAt": "2026-10-11T08:00:35.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1095",
+      "title": "Find in Mountain Array",
+      "slug": "find-in-mountain-array",
+      "problemName": "1095-find-in-mountain-array",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-in-mountain-array/",
+      "folderPath": "leetcode/1095-find-in-mountain-array/",
+      "readmePath": "leetcode/1095-find-in-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1095-find-in-mountain-array.py",
+          "path": "leetcode/1095-find-in-mountain-array/1095-find-in-mountain-array.py",
+          "sha": "c560dc9132aa2011ac0e96a4cdfe793b8962ab54",
+          "lastSyncedAt": "2026-12-20T15:28:22.256Z"
         }
       ]
     }
