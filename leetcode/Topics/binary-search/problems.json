@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-20T13:30:19.973Z",
+  "updatedAt": "2026-12-20T15:28:22.256Z",
   "problems": [
     {
       "frontendId": "33",
@@ -508,6 +508,26 @@
           "path": "leetcode/1011-capacity-to-ship-packages-within-d-days/1011-capacity-to-ship-packages-within-d-days.py",
           "sha": "7c8df5e40d83db9f6f01813cdb04501deb9bf48f",
           "lastSyncedAt": "2026-10-11T08:00:31.402Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1095",
+      "title": "Find in Mountain Array",
+      "slug": "find-in-mountain-array",
+      "problemName": "1095-find-in-mountain-array",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-in-mountain-array/",
+      "folderPath": "leetcode/1095-find-in-mountain-array/",
+      "readmePath": "leetcode/1095-find-in-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1095-find-in-mountain-array.py",
+          "path": "leetcode/1095-find-in-mountain-array/1095-find-in-mountain-array.py",
+          "sha": "c560dc9132aa2011ac0e96a4cdfe793b8962ab54",
+          "lastSyncedAt": "2026-12-20T15:28:22.256Z"
         }
       ]
     },
