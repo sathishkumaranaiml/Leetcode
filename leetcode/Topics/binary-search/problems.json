@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T14:38:40.681Z",
+  "updatedAt": "2026-12-23T09:12:10.327Z",
   "problems": [
     {
       "frontendId": "33",
@@ -52,6 +52,26 @@
           "path": "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.py",
           "sha": "320e45d9066ad636f47e0c11f7f2728ad7d039c5",
           "lastSyncedAt": "2026-12-20T08:31:31.845Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "leetcode/0069-sqrtx/",
+      "readmePath": "leetcode/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0069-sqrtx.py",
+          "path": "leetcode/0069-sqrtx/0069-sqrtx.py",
+          "sha": "7e0f58ea7ae0d9f526dc2d2f4996bd422c60ba12",
+          "lastSyncedAt": "2026-12-23T09:12:10.327Z"
         }
       ]
     },
