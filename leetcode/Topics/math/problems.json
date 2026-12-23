@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T14:38:40.681Z",
+  "updatedAt": "2026-12-23T09:12:10.327Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "leetcode/0048-rotate-image/0048-rotate-image.py",
           "sha": "91c5b487981c63c34a446d43db2b0a936eda22d3",
           "lastSyncedAt": "2026-10-11T07:17:32.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "leetcode/0069-sqrtx/",
+      "readmePath": "leetcode/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0069-sqrtx.py",
+          "path": "leetcode/0069-sqrtx/0069-sqrtx.py",
+          "sha": "7e0f58ea7ae0d9f526dc2d2f4996bd422c60ba12",
+          "lastSyncedAt": "2026-12-23T09:12:10.327Z"
         }
       ]
     },
