@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-10-11T08:02:29.450Z",
+  "updatedAt": "2026-12-27T16:03:39.358Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1084,6 +1084,26 @@
           "path": "leetcode/3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.py",
           "sha": "03c82caa91aeb5820cd7cff67b389eb7a5d297af",
           "lastSyncedAt": "2026-10-11T07:42:09.840Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "leetcode/3842-toggle-light-bulbs/",
+      "readmePath": "leetcode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "leetcode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "5bac22d7251a6e8edac8bbef6bf2ae01622d203c",
+          "lastSyncedAt": "2026-12-27T16:03:39.358Z"
         }
       ]
     },
