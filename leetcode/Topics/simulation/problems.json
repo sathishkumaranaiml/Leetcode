@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-10-11T08:01:18.594Z",
+  "updatedAt": "2026-12-27T15:59:07.215Z",
   "problems": [
     {
       "frontendId": "59",
@@ -164,6 +164,26 @@
           "path": "leetcode/3867-sum-of-gcd-of-formed-pairs/3867-sum-of-gcd-of-formed-pairs.py",
           "sha": "f28ec958cc06ab4d0eecc89301699710ea248907",
           "lastSyncedAt": "2026-10-11T07:43:32.605Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "leetcode/3894-traffic-signal-color/",
+      "readmePath": "leetcode/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "leetcode/3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "58b3d44d4282d2c1e29ee8a2a5312faf7e94b2ea",
+          "lastSyncedAt": "2026-12-27T15:59:07.215Z"
         }
       ]
     },
