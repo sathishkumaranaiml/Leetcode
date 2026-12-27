@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T15:33:56.615Z",
+  "updatedAt": "2026-12-27T16:03:39.358Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2656,6 +2656,26 @@
           "path": "leetcode/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.py",
           "sha": "932c3d83fbac07fe7502cc28754a22fe9f51dbc6",
           "lastSyncedAt": "2026-12-15T13:51:26.193Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "leetcode/3842-toggle-light-bulbs/",
+      "readmePath": "leetcode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "leetcode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "5bac22d7251a6e8edac8bbef6bf2ae01622d203c",
+          "lastSyncedAt": "2026-12-27T16:03:39.358Z"
         }
       ]
     },
