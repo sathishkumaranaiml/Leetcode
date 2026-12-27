@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 207 | 115 | 86 | 6 |
+| 208 | 116 | 86 | 6 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 3 |
 | 2026-12-21 | 1 |
 | 2026-12-23 | 1 |
-| 2026-12-27 | 1 |
+| 2026-12-27 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 108 | 52% |
+| Array | 109 | 52% |
+| Hash Table | 47 | 23% |
 | String | 47 | 23% |
 | Database | 46 | 22% |
-| Hash Table | 46 | 22% |
 | Two Pointers | 42 | 20% |
-| Sorting | 37 | 18% |
+| Sorting | 38 | 18% |
 | Sliding Window | 32 | 15% |
 | Binary Search | 27 | 13% |
 | Prefix Sum | 23 | 11% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 138 |
+| [Array](Topics/array/) | 139 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Search](Topics/binary-search/) | 36 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -62,14 +62,14 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 46 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [Design](Topics/design/) | 1 |
+| [design](Topics/design/) | 0 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 13 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 20 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 55 |
+| [Hash Table](Topics/hash-table/) | 56 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
 | [Interactive](Topics/interactive/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 3 |
@@ -89,9 +89,9 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
-| [Simulation](Topics/simulation/) | 10 |
+| [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 34 |
-| [Sorting](Topics/sorting/) | 42 |
+| [Sorting](Topics/sorting/) | 43 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 59 |
 | [String Matching](Topics/string-matching/) | 5 |
