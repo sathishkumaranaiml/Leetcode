@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-27T15:59:07.215Z",
+  "updatedAt": "2026-12-28T14:54:43.669Z",
   "problems": [
     {
       "frontendId": "2",
@@ -352,6 +352,26 @@
           "path": "leetcode/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.py",
           "sha": "f880734c621f3aca6a7c6d1203d70f4586c654b5",
           "lastSyncedAt": "2026-10-11T07:23:35.233Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3360",
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "problemName": "3360-stone-removal-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-removal-game/",
+      "folderPath": "leetcode/3360-stone-removal-game/",
+      "readmePath": "leetcode/3360-stone-removal-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3360-stone-removal-game.py",
+          "path": "leetcode/3360-stone-removal-game/3360-stone-removal-game.py",
+          "sha": "7d308f19d2145e64d96e489d9cef1e9498239e16",
+          "lastSyncedAt": "2026-12-28T14:54:43.669Z"
         }
       ]
     },
