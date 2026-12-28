@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 208 | 116 | 86 | 6 |
+| 209 | 117 | 86 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 19 days | 57 |
+| 2 days | 19 days | 58 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-22 | 3 |
 | 2026-09-23 | 5 |
 | 2026-09-24 | 3 |
 | 2026-09-25 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-27 | 2 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 109 | 52% |
-| Hash Table | 47 | 23% |
-| String | 47 | 23% |
+| Hash Table | 47 | 22% |
+| String | 47 | 22% |
 | Database | 46 | 22% |
 | Two Pointers | 42 | 20% |
 | Sorting | 38 | 18% |
 | Sliding Window | 32 | 15% |
 | Binary Search | 27 | 13% |
 | Prefix Sum | 23 | 11% |
-| Math | 17 | 8% |
+| Math | 18 | 9% |
 
 ## Topics
 
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 46 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [design](Topics/design/) | 0 |
+| [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 13 |
 | [Enumeration](Topics/enumeration/) | 2 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Interactive](Topics/interactive/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 3 |
 | [Linked List](Topics/linked-list/) | 5 |
-| [Math](Topics/math/) | 23 |
+| [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 5 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
-| [Simulation](Topics/simulation/) | 11 |
+| [Simulation](Topics/simulation/) | 12 |
 | [Sliding Window](Topics/sliding-window/) | 34 |
 | [Sorting](Topics/sorting/) | 43 |
 | [Stack](Topics/stack/) | 13 |
