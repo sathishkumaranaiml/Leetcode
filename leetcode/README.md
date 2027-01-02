@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 209 | 117 | 86 | 6 |
+| 211 | 119 | 86 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 19 days | 58 |
+| 1 days | 19 days | 59 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-23 | 5 |
 | 2026-09-24 | 3 |
 | 2026-09-25 | 1 |
 | 2026-10-11 | 3 |
@@ -28,15 +27,16 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-27 | 2 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 109 | 52% |
-| Hash Table | 47 | 22% |
-| String | 47 | 22% |
+| Hash Table | 48 | 23% |
+| String | 48 | 23% |
 | Database | 46 | 22% |
 | Two Pointers | 42 | 20% |
 | Sorting | 38 | 18% |
@@ -69,11 +69,11 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 20 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 56 |
+| [Hash Table](Topics/hash-table/) | 57 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
 | [Interactive](Topics/interactive/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 3 |
-| [Linked List](Topics/linked-list/) | 5 |
+| [Linked List](Topics/linked-list/) | 6 |
 | [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
@@ -93,7 +93,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 34 |
 | [Sorting](Topics/sorting/) | 43 |
 | [Stack](Topics/stack/) | 13 |
-| [String](Topics/string/) | 59 |
+| [String](Topics/string/) | 60 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
